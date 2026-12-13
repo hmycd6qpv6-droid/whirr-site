@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Orbital Lunch</title>
+    <link>https://whirrapp.uk/demo/orbital/feed.xml</link>
+    <description>Short original synthesizer studies for a midday break.</description>
+    <language>en-gb</language>
+    <itunes:author>Whirr Studio</itunes:author>
+    <itunes:image href="https://whirrapp.uk/demo/orbital/cover.jpg" />
+    <item>
+      <title>A Picnic on Europa</title>
+      <description>A Picnic on Europa. Short original synthesizer studies for a midday break.</description>
+      <guid isPermaLink="false">whirr-demo-orbital-0</guid>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
+      <itunes:duration>95</itunes:duration>
+      <enclosure url="https://whirrapp.uk/demo/orbital/episode-1.mp3" type="audio/mpeg" length="760804" />
+    </item>
+    <item>
+      <title>Between Two Moons</title>
+      <description>Between Two Moons. Short original synthesizer studies for a midday break.</description>
+      <guid isPermaLink="false">whirr-demo-orbital-1</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+      <itunes:duration>115</itunes:duration>
+      <enclosure url="https://whirrapp.uk/demo/orbital/episode-2.mp3" type="audio/mpeg" length="920739" />
+    </item>
+    <item>
+      <title>The Quiet Side of Saturn</title>
+      <description>The Quiet Side of Saturn. Short original synthesizer studies for a midday break.</description>
+      <guid isPermaLink="false">whirr-demo-orbital-2</guid>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+      <itunes:duration>145</itunes:duration>
+      <enclosure url="https://whirrapp.uk/demo/orbital/episode-3.mp3" type="audio/mpeg" length="1160746" />
+    </item>
+  </channel>
+</rss>

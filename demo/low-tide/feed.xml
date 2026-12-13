@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Low Tide FM</title>
+    <link>https://whirrapp.uk/demo/low-tide/feed.xml</link>
+    <description>A collection of synthesized coastal soundscapes.</description>
+    <language>en-gb</language>
+    <itunes:author>Whirr Studio</itunes:author>
+    <itunes:image href="https://whirrapp.uk/demo/low-tide/cover.jpg" />
+    <item>
+      <title>The Last Ferry Home</title>
+      <description>The Last Ferry Home. A collection of synthesized coastal soundscapes.</description>
+      <guid isPermaLink="false">whirr-demo-low-tide-0</guid>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
+      <itunes:duration>90</itunes:duration>
+      <enclosure url="https://whirrapp.uk/demo/low-tide/episode-1.mp3" type="audio/mpeg" length="720675" />
+    </item>
+    <item>
+      <title>Rain at the Harbour</title>
+      <description>Rain at the Harbour. A collection of synthesized coastal soundscapes.</description>
+      <guid isPermaLink="false">whirr-demo-low-tide-1</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+      <itunes:duration>120</itunes:duration>
+      <enclosure url="https://whirrapp.uk/demo/low-tide/episode-2.mp3" type="audio/mpeg" length="960675" />
+    </item>
+    <item>
+      <title>First Light on the Pier</title>
+      <description>First Light on the Pier. A collection of synthesized coastal soundscapes.</description>
+      <guid isPermaLink="false">whirr-demo-low-tide-2</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0000</pubDate>
+      <itunes:duration>135</itunes:duration>
+      <enclosure url="https://whirrapp.uk/demo/low-tide/episode-3.mp3" type="audio/mpeg" length="1080679" />
+    </item>
+  </channel>
+</rss>
