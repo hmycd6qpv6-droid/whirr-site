@@ -27,7 +27,7 @@ footer{margin-top:3rem;padding-top:1.2rem;border-top:1px solid var(--rule);color
 <body>
 <main>
 <h1>Whirr — Privacy Policy</h1>
-<p class="updated">Last updated: 27 December 2026</p>
+<p class="updated">Last updated: 2 January 2027</p>
 
 <p class="lede">Whirr is an iPhone and iPad app that plays podcasts on its own and connects to
 <a href="https://www.audiobookshelf.org">Audiobookshelf</a>, a self-hosted media server. This policy describes what Whirr does with your information.</p>
@@ -84,7 +84,7 @@ directory request. Previewing a feed contacts the feed provider directly.</p>
 <p>When you send an audiobook or an Audiobookshelf podcast episode to Apple Watch, your iPhone passes the Watch only which title it is, its name and author or show, and its size. The Watch then downloads it from your Audiobookshelf server using its own sign-in, as it does for a download you start on the Watch. Your iPhone sends no password, token or download address for this, and the Watch acts only on a request from the same Audiobookshelf account it is signed in to.</p>
 <p>The Watch tells your iPhone which episodes and books it holds, including ones you downloaded on the Watch itself, how their downloads are going, how much of its storage they use and where you are in each, so both devices show the same state. Removing a title deletes its copy from the Watch. Signing out of Whirr on the Watch deletes the audiobooks and Audiobookshelf episodes on it, but keeps episodes of podcasts you follow in Whirr, which do not belong to a server account. Nothing about this reaches the developer.</p>
 <h2>Podcast backup files</h2>
-<p>Whirr writes a backup file when you use Create Backup, or, if you turn on Back Up Automatically, when you open the app, at most once a day. Both are optional, and you choose where the files go. If you choose a folder in a cloud service, that service stores them. The file is plain, unencrypted JSON containing the feed addresses of the podcasts you follow, your podcast settings, your listening state and history, and the ads Whirr has learned to skip, stored as numerical fingerprints that cannot be turned back into words or sound. It never contains passwords, feed passwords, tokens, Audiobookshelf data, transcripts or audio. Some private feed addresses include an access key, so treat backup files as private. Whirr never sends a backup to the developer.</p>
+<p>Whirr writes a backup file when you use Create Backup, or, if you turn on Back Up Automatically, when you open the app, at most once a day. Both are optional, and you choose where the files go. If you choose a folder in a cloud service, that service stores them. The file is plain, unencrypted JSON containing the feed addresses of the podcasts you follow, your podcast settings, your listening state and history, your Smart Lists (their names, rules, chosen shows and hidden episodes), and the ads Whirr has learned to skip, stored as numerical fingerprints that cannot be turned back into words or sound. If a Smart List uses Audiobookshelf podcasts, the file also contains your Audiobookshelf user ID, the titles and identifiers of the shows you chose or excluded, and the identifiers of episodes you hid. Learned ads can include ones from Audiobookshelf episodes, but the file does not say which episodes they came from. It never contains passwords, feed passwords, tokens, transcripts or audio. Some private feed addresses include an access key, so treat backup files as private. Whirr never sends a backup to the developer.</p>
 
 <h2>What is stored on your device</h2>
 <table>
