@@ -38,7 +38,8 @@ developer, no analytics, no telemetry, and no third-party crash reporting or adv
 app. Nothing you do in Whirr is transmitted to the developer. Following a podcast in
 Whirr contacts the hosts of its feed, episodes and artwork; those services
 receive ordinary network metadata and are governed by their own policies. Optional tips are
-processed by Apple through the App Store; Whirr receives no payment or personal information.</p>
+processed by Apple through the App Store; Whirr receives no payment or personal information.
+Whirr may ask you once for an App Store rating. Apple shows the request and handles any rating you give, and Whirr is not told whether you gave one.</p>
 <p>If you turn on iCloud Sync for podcasts, Whirr keeps your podcast subscriptions and listening state in your own private iCloud database, which Apple runs. The developer cannot read it. See iCloud Sync for podcasts below.</p>
 <p>You do not have to take that on trust. The source code of every released version is published at
 <a href="https://github.com/whirr-app/Whirr">github.com/whirr-app/Whirr</a>, so the absence of
@@ -98,10 +99,11 @@ directory request. Previewing a feed contacts the feed provider directly.</p>
 <tr><td>Episodes and audiobooks sent to Apple Watch</td><td>Whirr's container on the Watch</td><td>Removed when you remove the title and, unless you choose to keep them, when podcasts you follow in Whirr finish playing. Audiobooks and Audiobookshelf episodes are also removed when you sign out on the Watch; sign-out keeps episodes of podcasts you follow in Whirr. Your iPhone forgets the audiobooks and Audiobookshelf episodes it sent when you sign out on the iPhone</td></tr>
 <tr><td>Transcripts of downloaded podcast episodes, and what Whirr learns to skip ads</td><td>App container</td><td>Made on this device and never sent to the developer. Transcripts are excluded from iCloud backup and deleted with the download; learned ads are kept until they expire or you forget them, and are included in device backups and podcast backup files</td></tr>
 <tr><td>Titles and other details shown in Spotlight and Siri, on iOS 27 or later</td><td>Apple's on-device system stores</td><td>See Siri, Spotlight and Shortcuts below</td></tr>
+<tr><td>How long you have played in Whirr on this device, and when you last finished something</td><td>App container</td><td>Used only to decide when to ask you once for an App Store rating. Never sent to the developer or to Apple by Whirr; included in device backups. That Whirr has asked is kept in iCloud key-value storage, so your other devices do not ask again</td></tr>
 <tr><td>Cover artwork cache</td><td>App container</td><td>Account-owned server artwork clears on sign-out; device-owned RSS cache follows its subscription</td></tr>
 <tr><td>App-wide display preferences</td><td>iCloud key-value storage</td><td>A fixed allowlist of non-sensitive settings only — never server addresses, account identity, credentials, tokens, library contents, or media</td></tr>
 <tr><td>When you fell asleep, read from the Health app, when Rewind to When I Fell Asleep is on</td><td><strong>Not stored</strong></td><td>Read on this iPhone to offer to play from that point, then discarded; never sent anywhere</td></tr>
-<tr><td>Which part of a book played when, when Rewind to When I Fell Asleep is on</td><td>Local database in the app container</td><td>Kept for 72 hours and deleted when you turn the setting off; never sent anywhere</td></tr>
+<tr><td>Which part of a book or podcast episode played when, when Rewind to When I Fell Asleep is on</td><td>Local database in the app container</td><td>Kept for 72 hours and deleted when you turn the setting off; never sent anywhere</td></tr>
 <tr><td>Text of an audiobook transcribed for Look Back, or to find where you fell asleep</td><td><strong>Not stored</strong></td><td>Transcribed on this device from your downloaded copy or, for Look Back, the audio streamed from your server, and kept in memory only, then discarded; never written to storage or sent anywhere</td></tr>
 <tr><td>Podcast subscriptions and listening state, when iCloud Sync is on</td><td>Your private iCloud database</td><td>Encrypted CloudKit fields; see iCloud Sync for podcasts</td></tr>
 </table>
